@@ -18,7 +18,7 @@ function App() {
   const [loading, setLoading] = useState(true);
   const [error,setError] = useState("");
   useEffect(()=>{ 
-    fetch("http://localhost:5000/api/products")
+    fetch(`${import.meta.env.VITE_API_URL}/api/products`)
     .then((response)=>response.json())
     .then((data) =>{
       setProducts(data);
