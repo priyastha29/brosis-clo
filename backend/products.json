@@ -4,31 +4,20 @@
     "name": "Classic T-Shirt",
     "price": 1500,
     "category": "Clothing",
-    "image": "/images/Tshirt.jpg",
-    "description": "Comfortable and stylish classic T-shirt."
+    "image": "/images/Tshirt.jpg"
   },
   {
     "id": 2,
     "name": "Classic Pants",
     "price": 3500,
     "category": "Clothing",
-    "image": "/images/Pants.jpg",
-    "description": "Modern classic pants for everyday wear."
+    "image": "/images/Pants.jpg"
   },
   {
-    "id": 3,
-    "name": "Classic Watch",
-    "price": 2500,
+    "id": 1797074027957,
+    "name": "Watch",
+    "price": 5000,
     "category": "Accessories",
-    "image": "/images/Watch.jpg",
-    "description": "Elegant watch for a stylish look."
-  },
-  {
-    "id": 4,
-    "name": "New Hoodie",
-    "price": 2500,
-    "category": "Clothing",
-    "image": "/images/Hoodie.jpg",
-    "description": "Comfortable hoodie"
+    "image": "/images/Watch.jpg"
   }
 ]

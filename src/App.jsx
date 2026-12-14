@@ -8,9 +8,10 @@ import Checkout from "./components/checkOut";
 import Wishlist from "./components/Wishlist";
 import Hero from "./components/Hero";
 import Footer from "./components/Footer";
-
-
-
+import AdminLogin from "./pages/AdminLogin";
+import AdminDashBoard from "./pages/AdminDashboard";
+import PaymentSuccess from "./pages/PaymentSuccess";
+import PaymentFailure from "./pages/PaymentFailure";
 
 function App() {
   const location = useLocation();
@@ -94,6 +95,8 @@ function App() {
 const total = cart.reduce((sum, item) => {
   return sum + item.price * item.quantity;
 }, 0);
+
+
  
 return (
   <Routes>
@@ -207,7 +210,12 @@ return (
     setSearchTerm={setSearchTerm} />
     <About />
     <Footer /></> }/>
-  </Routes>
+    <Route path="/admin/login"element={<AdminLogin/>}/>
+    <Route path="/admin" element={<AdminDashBoard/>}/>
+    <Route path="/payment-success" element={<PaymentSuccess />}/>
+    <Route path="/payment-failure" element={<PaymentFailure />}
+/>
+</Routes>
 );
 }
 export default App;
